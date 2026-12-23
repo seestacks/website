@@ -17,7 +17,7 @@ const INK = "#0a0c10";
 const HAIR = "#1f2633";
 const CREAM = "#f1ede5";
 const CREAM_DIM = "#cbc6bd";
-const ACCENT = "#34ddf5";
+const ACCENT = "#F59E0B";
 
 export function renderOgImage() {
   return new ImageResponse(
@@ -66,19 +66,36 @@ export function renderOgImage() {
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
           <div
             style={{
+              width: 56,
+              height: 56,
+              borderRadius: 14,
+              background: "#F59E0B",
               display: "flex",
               flexDirection: "column",
-              alignItems: "flex-end",
-              gap: 7,
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 5,
+              padding: 8,
             }}
           >
-            <div style={{ width: 34, height: 9, borderRadius: 5, background: ACCENT }} />
             <div
-              style={{ width: 40, height: 9, borderRadius: 5, background: CREAM, opacity: 0.72 }}
-            />
-            <div
-              style={{ width: 46, height: 9, borderRadius: 5, background: CREAM, opacity: 0.38 }}
-            />
+              style={{
+                width: 34,
+                height: 10,
+                borderRadius: 4,
+                background: "#0E1116",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 5,
+                transform: "rotate(-6deg)",
+              }}
+            >
+              <div style={{ width: 6, height: 6, borderRadius: 99, background: "#FFFFFF" }} />
+              <div style={{ width: 6, height: 6, borderRadius: 99, background: "#FFFFFF" }} />
+            </div>
+            <div style={{ width: 32, height: 10, borderRadius: 4, background: "#0E1116" }} />
+            <div style={{ width: 36, height: 10, borderRadius: 4, background: "#0E1116" }} />
           </div>
           <div style={{ color: CREAM, fontSize: 38, fontWeight: 600, letterSpacing: -0.5 }}>
             Seestack
