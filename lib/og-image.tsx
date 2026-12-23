@@ -69,7 +69,8 @@ export function renderOgImage() {
               width: 56,
               height: 56,
               borderRadius: 14,
-              background: "#F59E0B",
+              background: "#1B1D23",
+              border: "1px solid rgba(255,255,255,0.12)",
               display: "flex",
               flexDirection: "column",
               alignItems: "center",
@@ -83,7 +84,7 @@ export function renderOgImage() {
                 width: 34,
                 height: 10,
                 borderRadius: 4,
-                background: "#221911",
+                background: "#FBBF24",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -91,11 +92,11 @@ export function renderOgImage() {
                 transform: "rotate(-6deg)",
               }}
             >
-              <div style={{ width: 6, height: 6.5, borderRadius: 99, background: "#F7AC17" }} />
-              <div style={{ width: 6, height: 6.5, borderRadius: 99, background: "#F7AC17" }} />
+              <div style={{ width: 6, height: 6.5, borderRadius: 99, background: "#1B1D23" }} />
+              <div style={{ width: 6, height: 6.5, borderRadius: 99, background: "#1B1D23" }} />
             </div>
-            <div style={{ width: 32, height: 10, borderRadius: 4, background: "#271D14" }} />
-            <div style={{ width: 36, height: 10, borderRadius: 4, background: "#2D2117" }} />
+            <div style={{ width: 32, height: 10, borderRadius: 4, background: "#F59E0B" }} />
+            <div style={{ width: 36, height: 10, borderRadius: 4, background: "#E08508" }} />
           </div>
           <div style={{ color: CREAM, fontSize: 38, fontWeight: 600, letterSpacing: -0.5 }}>
             Seestack
